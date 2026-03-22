@@ -1,6 +1,5 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id">
-
 <head>
 
 <meta charset="UTF-8">
@@ -8,7 +7,7 @@
 
 <title>Melintasi Indonesia</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
 
 <style>
 
@@ -16,46 +15,36 @@
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:'Poppins',sans-serif;
 }
 
 body{
-background:#020617;
+font-family:Poppins;
 color:white;
 overflow-x:hidden;
-}
-
-canvas{
-position:fixed;
-top:0;
-left:0;
-z-index:-1;
+background:black;
 }
 
 section{
 min-height:100vh;
 display:flex;
-flex-direction:column;
-justify-content:center;
 align-items:center;
+justify-content:center;
 text-align:center;
 padding:80px 20px;
-}
-
-.hero{
-background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.8)),
-url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
-background-size:cover;
-background-position:center;
+flex-direction:column;
+position:relative;
 }
 
 h1{
-font-size:60px;
+font-family:"Playfair Display";
+font-size:64px;
 margin-bottom:20px;
+letter-spacing:2px;
 }
 
 h2{
-font-size:40px;
+font-family:"Playfair Display";
+font-size:42px;
 margin-bottom:20px;
 }
 
@@ -66,23 +55,54 @@ font-size:18px;
 opacity:.9;
 }
 
-button{
-margin-top:35px;
-padding:14px 30px;
-border:none;
-border-radius:40px;
-background:white;
-color:black;
-font-weight:bold;
-cursor:pointer;
+.hero{
+background:url("https://images.unsplash.com/photo-1501785888041-af3ef285b470") center/cover fixed;
 }
 
-button:hover{
-transform:scale(1.1);
+.aceh{
+background:url("https://images.unsplash.com/photo-1526779259212-756e0b1f53d2") center/cover fixed;
 }
 
-.place{
-background:linear-gradient(180deg,#020617,#0f172a);
+.jawa{
+background:url("https://images.unsplash.com/photo-1549887534-3ec93abae3ad") center/cover fixed;
+}
+
+.kalimantan{
+background:url("https://images.unsplash.com/photo-1472214103451-9374bd1c798e") center/cover fixed;
+}
+
+.bali{
+background:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") center/cover fixed;
+}
+
+.ntt{
+background:url("https://images.unsplash.com/photo-1604999333679-b86d54738315") center/cover fixed;
+}
+
+.sulawesi{
+background:url("https://images.unsplash.com/photo-1519817650390-64a93db511aa") center/cover fixed;
+}
+
+.maluku{
+background:url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee") center/cover fixed;
+}
+
+.papua{
+background:url("https://images.unsplash.com/photo-1482192596544-9eb780fc7f66") center/cover fixed;
+}
+
+.overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.55);
+}
+
+.content{
+position:relative;
+z-index:2;
 }
 
 .fade{
@@ -96,30 +116,24 @@ opacity:1;
 transform:translateY(0);
 }
 
-.map{
+button{
 margin-top:40px;
-font-size:20px;
-letter-spacing:3px;
-opacity:.8;
+padding:15px 30px;
+border:none;
+border-radius:30px;
+font-weight:bold;
+background:white;
+cursor:pointer;
 }
 
-.ship{
-font-size:35px;
-margin-top:20px;
-animation: sail 12s linear infinite;
-}
-
-@keyframes sail{
-
-0%{transform:translateX(-500px);}
-100%{transform:translateX(500px);}
-
+button:hover{
+transform:scale(1.1);
 }
 
 footer{
 padding:40px;
-opacity:.6;
 text-align:center;
+background:black;
 }
 
 </style>
@@ -128,7 +142,6 @@ text-align:center;
 
 <body>
 
-
 <audio autoplay loop>
 
 <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8f6c3e2e3.mp3?filename=romantic-piano-110624.mp3">
@@ -136,240 +149,250 @@ text-align:center;
 </audio>
 
 
-<canvas id="stars"></canvas>
-
-
 <section class="hero">
 
-<h1>Melintasi Indonesia</h1>
+<div class="overlay"></div>
+
+<div class="content">
+
+<h1>Jalan Jalan keliling Indonesia bareng Sigit!!!</h1>
 
 <p>
 
-Indonesia bukan hanya tentang peta.  
-Ia adalah cerita panjang yang tersebar dari barat hingga timur.
+Ca..Indonesia bukan sekadar kumpulan pulau.  
+Ia adalah perjalanan panjang tentang alam, budaya, dan manusia.
 
-Setiap pulau memiliki cara sendiri  
-untuk membuat orang berhenti sejenak  
+Dari barat sampai timur,  
+setiap tempat memiliki cara sendiri  
+untuk membuat seseorang berhenti sejenak  
 dan menyadari betapa luasnya dunia ini.
-
-Website kecil ini hanyalah sebuah perjalanan sederhana  
-melihat Indonesia dari sisi yang berbeda.
 
 </p>
 
-<button onclick="scrollNext()">Mulai</button>
-
-<div class="map">
-
-Aceh → Jawa → Kalimantan → Bali → Nusa Tenggara → Sulawesi → Maluku → Papua
+<button onclick="scrollNext()">Mulai Perjalanan</button>
 
 </div>
-
-<div class="ship">⛵</div>
 
 </section>
 
 
 
-<section class="place fade">
+<section class="aceh fade">
+
+<div class="overlay"></div>
+
+<div class="content">
 
 <h2>Aceh</h2>
 
 <p>
 
-Aceh dikenal sebagai Serambi Mekah.  
-Wilayah ini menjadi salah satu pintu awal  
-masuknya Islam ke Nusantara.
+Di ujung barat Indonesia berdiri Aceh,  
+wilayah yang sering disebut Serambi Mekah.
 
-Di ujung barat Indonesia ini  
-perjalanan dimulai.
-
+Di sinilah perjalanan dimulai.  
 Tempat yang mengingatkan bahwa  
-setiap langkah panjang  
-selalu memiliki titik awal yang sederhana.
+setiap langkah panjang selalu memiliki awal.
 
 </p>
+
+</div>
 
 </section>
 
 
 
-<section class="place fade">
+<section class="jawa fade">
+
+<div class="overlay"></div>
+
+<div class="content">
 
 <h2>Jawa</h2>
 
 <p>
 
-Pulau Jawa adalah pusat sejarah dan kehidupan modern Indonesia.  
-Di sini kerajaan besar pernah berdiri  
-dan kota besar terus berkembang.
+Pulau yang penuh sejarah.  
+Kerajaan besar pernah berdiri di sini,  
+dan hingga hari ini kehidupan terus bergerak cepat.
 
-Namun di balik hiruk pikuknya,  
-Jawa selalu punya sudut kecil  
-yang menyimpan cerita tenang.
+Namun di balik semua itu,  
+Jawa selalu menyimpan sudut tenang  
+yang membuat orang ingin kembali.
 
 </p>
+
+</div>
 
 </section>
 
 
 
-<section class="place fade">
+<section class="kalimantan fade">
+
+<div class="overlay"></div>
+
+<div class="content">
 
 <h2>Kalimantan</h2>
 
 <p>
 
-Hutan tropis Kalimantan adalah salah satu yang terbesar di dunia.  
-Sungai-sungainya panjang  
-dan kehidupan berjalan lebih pelan dibanding kota besar.
+Hutan tropis yang luas  
+dan sungai panjang yang membelah alam.
 
-Di tempat seperti ini,  
-alam mengajarkan bahwa ketenangan  
-sering kali lebih berarti daripada keramaian.
+Kalimantan mengajarkan satu hal sederhana:  
+keindahan sering kali hadir  
+dalam ketenangan yang tidak banyak bicara.
 
 </p>
+
+</div>
 
 </section>
 
 
 
-<section class="place fade">
+<section class="bali fade">
+
+<div class="overlay"></div>
+
+<div class="content">
 
 <h2>Bali</h2>
 
 <p>
 
-Bali dikenal dunia karena budayanya yang kuat  
-dan alamnya yang memikat.
+Pulau kecil yang dikenal dunia.  
+Budaya, seni, dan alam hidup berdampingan.
 
-Di pulau ini, senja selalu terasa sedikit berbeda.  
-Langit berubah warna perlahan  
-dan waktu seperti berjalan lebih pelan.
+Ketika senja datang di Bali,  
+langit berubah perlahan  
+seolah waktu memilih berjalan lebih pelan.
 
 </p>
+
+</div>
 
 </section>
 
 
 
-<section class="place fade">
+<section class="ntt fade">
+
+<div class="overlay"></div>
+
+<div class="content">
 
 <h2>Nusa Tenggara</h2>
 
 <p>
 
-Wilayah ini dipenuhi pulau-pulau kecil  
-dengan laut biru yang luas.
+Pulau-pulau kecil dengan laut biru luas.  
+Di sinilah Komodo hidup sebagai makhluk purba terakhir.
 
-Di sinilah Komodo hidup  
-sebagai salah satu makhluk purba terakhir di dunia.
-
-Tempat yang menunjukkan  
-bahwa alam Indonesia masih menyimpan banyak keajaiban.
+Tempat yang mengingatkan bahwa  
+alam Indonesia masih menyimpan banyak keajaiban.
 
 </p>
+
+</div>
 
 </section>
 
 
 
-<section class="place fade">
+<section class="sulawesi fade">
+
+<div class="overlay"></div>
+
+<div class="content">
 
 <h2>Sulawesi</h2>
 
 <p>
 
-Sulawesi memiliki budaya yang sangat beragam.  
-Dari tradisi Toraja hingga laut Bunaken yang terkenal di dunia.
+Pulau dengan bentuk unik  
+dan budaya yang sangat beragam.
 
-Pulau ini seperti buku panjang  
-yang setiap halamannya berisi cerita baru.
+Setiap daerah di Sulawesi seperti halaman baru  
+dari cerita panjang tentang Indonesia.
 
 </p>
+
+</div>
 
 </section>
 
 
 
-<section class="place fade">
+<section class="maluku fade">
+
+<div class="overlay"></div>
+
+<div class="content">
 
 <h2>Maluku</h2>
 
 <p>
 
-Maluku pernah menjadi pusat perdagangan rempah dunia.  
-Berabad-abad lalu bangsa-bangsa datang ke sini  
-hanya untuk mencari kekayaan alamnya.
-
-Hari ini Maluku tetap sederhana,  
-dengan laut yang tenang dan pulau-pulau yang damai.
+Tanah rempah yang dahulu diperebutkan dunia.  
+Dari pulau-pulau kecil inilah  
+sejarah perdagangan global pernah dimulai.
 
 </p>
+
+</div>
 
 </section>
 
 
 
-<section class="place fade">
+<section class="papua fade">
+
+<div class="overlay"></div>
+
+<div class="content">
 
 <h2>Papua</h2>
 
 <p>
 
-Papua adalah tempat  
-di mana matahari Indonesia pertama kali terbit.
+Di timur Indonesia,  
+matahari pertama kali menyentuh negeri ini.
 
-Pegunungan, hutan luas,  
-dan budaya yang sangat kaya  
-menjadikannya salah satu wilayah paling unik di Nusantara.
-
-Perjalanan dari barat akhirnya sampai di timur.
+Perjalanan panjang akhirnya sampai di sini.
 
 </p>
+
+</div>
 
 </section>
 
 
 
-<section class="place fade">
+<section style="background:black">
 
 <h2>Catatan Kecil</h2>
 
 <p>
 
-Indonesia terlalu luas untuk dipahami  
-hanya melalui peta atau buku.
-
-Kadang kita perlu benar-benar melihatnya  
-untuk mengerti seberapa indah negeri ini.
-
-</p>
-
-<br>
-
-<p>
-
-Dan kadang, ketika melihat semua tempat seperti ini,  
-terlintas satu pikiran sederhana.
-
-Bahwa perjalanan jauh  
-sering kali tidak terlalu terasa jauh  
-ketika ada seseorang yang berjalan di arah yang sama.
-
-</p>
-
-<br>
-
-<p>
-
-Bukan tentang harus pergi bersama.  
-Bukan juga tentang merencanakan sesuatu.
-
-Hanya sekadar menyadari  
-bahwa beberapa perjalanan  
-akan terasa lebih menarik  
-jika tidak dijalani sendirian.
+Indonesia terlalu luas untuk diceritakan hanya dengan satu perjalanan.
+Setiap pulau memiliki ceritanya sendiri, setiap tempat punya cara berbeda untuk membuat seseorang berhenti sejenak dan melihat dunia dengan cara yang baru.
+Kadang ketika melihat semua keindahan ini, ada satu pikiran sederhana yang muncul.
+Bahwa tempat-tempat seperti ini terasa sayang jika hanya dilihat sekali, atau bahkan hanya dilihat sendirian.
+Bukan berarti setiap perjalanan harus ditemani.
+Karena ada kalanya seseorang memang perlu berjalan sendiri untuk memahami banyak hal.
+Namun jika suatu hari ada kesempatan untuk melihat dunia yang luas ini bersama seseorang yang tepat,
+mungkin perjalanan itu akan terasa sedikit berbeda.
+Sedikit lebih hangat.
+Sedikit lebih berarti.
+Dan mungkin…
+lebih mudah diingat.
+Karena pada akhirnya,
+tempat yang indah memang selalu menarik untuk dikunjungi.
+Tapi kenangan yang benar-benar bertahan lama
+biasanya datang dari siapa yang ada di sana bersama kita.
 
 </p>
 
@@ -379,7 +402,7 @@ jika tidak dijalani sendirian.
 
 <footer>
 
-Sigit
+Sigit maulana•
 
 </footer>
 
@@ -399,7 +422,6 @@ behavior:'smooth'
 
 }
 
-
 const elements=document.querySelectorAll('.fade');
 
 window.addEventListener('scroll',()=>{
@@ -417,47 +439,6 @@ el.classList.add('show');
 });
 
 });
-
-
-const canvas=document.getElementById("stars");
-const ctx=canvas.getContext("2d");
-
-canvas.width=window.innerWidth;
-canvas.height=window.innerHeight;
-
-let stars=[];
-
-for(let i=0;i<200;i++){
-
-stars.push({
-
-x:Math.random()*canvas.width,
-y:Math.random()*canvas.height,
-r:Math.random()*2
-
-});
-
-}
-
-function draw(){
-
-ctx.clearRect(0,0,canvas.width,canvas.height);
-
-ctx.fillStyle="white";
-
-stars.forEach(s=>{
-
-ctx.beginPath();
-ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
-ctx.fill();
-
-});
-
-requestAnimationFrame(draw);
-
-}
-
-draw();
 
 </script>
 
