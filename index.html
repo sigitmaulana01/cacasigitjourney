@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="id">
 
 <head>
@@ -6,129 +6,120 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Journey Across Java</title>
+<title>Melintasi Indonesia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
 
 <style>
 
-body{
+*{
 margin:0;
-font-family:'Segoe UI',sans-serif;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
 background:#020617;
 color:white;
-line-height:1.8;
 overflow-x:hidden;
 }
 
-/* BACKGROUND BINTANG */
-
-.stars{
+canvas{
 position:fixed;
-width:100%;
-height:100%;
-background:url("https://www.transparenttextures.com/patterns/stardust.png");
-animation:starsMove 120s linear infinite;
+top:0;
+left:0;
 z-index:-1;
 }
 
-@keyframes starsMove{
-from{background-position:0 0;}
-to{background-position:10000px 5000px;}
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:80px 20px;
 }
-
-/* HERO */
 
 .hero{
-height:100vh;
-display:flex;
-align-items:center;
-justify-content:center;
-text-align:center;
-padding:20px;
+background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.8)),
+url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+background-size:cover;
+background-position:center;
 }
 
-.hero-box{
+h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+h2{
+font-size:40px;
+margin-bottom:20px;
+}
+
+p{
 max-width:750px;
+line-height:1.9;
+font-size:18px;
+opacity:.9;
 }
 
-.hero h1{
-font-size:50px;
-letter-spacing:2px;
-}
-
-.typing{
-font-size:20px;
-margin-top:20px;
-opacity:0.9;
-}
-
-/* BUTTON */
-
-.btn{
-display:inline-block;
-margin-top:30px;
-padding:14px 34px;
-background:#fbbf24;
+button{
+margin-top:35px;
+padding:14px 30px;
+border:none;
+border-radius:40px;
+background:white;
 color:black;
-border-radius:30px;
-text-decoration:none;
 font-weight:bold;
-transition:0.3s;
+cursor:pointer;
 }
 
-.btn:hover{
-transform:scale(1.08);
+button:hover{
+transform:scale(1.1);
 }
 
-/* SECTION */
-
-section{
-max-width:900px;
-margin:auto;
-padding:80px 20px;
+.place{
+background:linear-gradient(180deg,#020617,#0f172a);
 }
 
-/* CARD */
-
-.card{
-background:rgba(255,255,255,0.05);
-padding:35px;
-margin:40px 0;
-border-radius:18px;
-border:1px solid rgba(255,255,255,0.1);
-backdrop-filter:blur(8px);
-transform:translateY(60px);
+.fade{
 opacity:0;
-transition:0.9s;
+transform:translateY(40px);
+transition:1.2s;
 }
 
-.card.show{
-transform:translateY(0);
+.show{
 opacity:1;
+transform:translateY(0);
 }
 
-.card h2{
-color:#fbbf24;
-margin-bottom:10px;
+.map{
+margin-top:40px;
+font-size:20px;
+letter-spacing:3px;
+opacity:.8;
 }
 
-/* STORY */
-
-.story{
-font-size:21px;
-max-width:720px;
-margin:auto;
-text-align:center;
-line-height:2;
+.ship{
+font-size:35px;
+margin-top:20px;
+animation: sail 12s linear infinite;
 }
 
-/* FOOTER */
+@keyframes sail{
+
+0%{transform:translateX(-500px);}
+100%{transform:translateX(500px);}
+
+}
 
 footer{
+padding:40px;
+opacity:.6;
 text-align:center;
-padding:80px 20px;
-opacity:0.8;
-max-width:800px;
-margin:auto;
 }
 
 </style>
@@ -137,224 +128,338 @@ margin:auto;
 
 <body>
 
-<div class="stars"></div>
 
-<!-- HERO -->
+<audio autoplay loop>
 
-<div class="hero">
+<source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8f6c3e2e3.mp3?filename=romantic-piano-110624.mp3">
 
-<div class="hero-box">
+</audio>
 
-<h1>Journey Across Java</h1>
 
-<p class="typing" id="typing"></p>
+<canvas id="stars"></canvas>
 
-<a href="#journey" class="btn">Mulai Perjalanan</a>
 
-</div>
+<section class="hero">
 
-</div>
-
-<!-- DESTINASI -->
-
-<section id="journey">
-
-<div class="card">
-
-<h2>Banten</h2>
+<h1>Melintasi Indonesia</h1>
 
 <p>
 
-Di barat Pulau Jawa perjalanan ini dimulai. Dahulu wilayah ini menjadi salah satu gerbang penting Nusantara, tempat para pedagang dari berbagai penjuru dunia datang membawa rempah, bahasa, dan cerita dari negeri yang jauh.
+Indonesia bukan hanya tentang peta.  
+Ia adalah cerita panjang yang tersebar dari barat hingga timur.
 
-Angin laut di pesisir barat terasa tenang. Di tempat seperti ini seseorang biasanya mulai sadar bahwa dunia ternyata jauh lebih luas dari yang selama ini ia bayangkan.
+Setiap pulau memiliki cara sendiri  
+untuk membuat orang berhenti sejenak  
+dan menyadari betapa luasnya dunia ini.
 
-Setiap perjalanan besar hampir selalu dimulai dari tempat yang sederhana seperti ini.
-
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>Jawa Barat</h2>
-
-<p>
-
-Memasuki Jawa Barat, lanskap berubah menjadi pegunungan hijau dan udara yang terasa lebih sejuk. Tanah yang subur membuat kehidupan tumbuh dengan tenang di antara sawah, hutan, dan kota.
-
-Budaya Sunda yang hidup di wilayah ini dikenal dengan kelembutannya. Barangkali karena itu perjalanan di sini terasa lebih santai, seperti percakapan panjang yang tidak terasa waktunya.
+Website kecil ini hanyalah sebuah perjalanan sederhana  
+melihat Indonesia dari sisi yang berbeda.
 
 </p>
 
-</div>
+<button onclick="scrollNext()">Mulai</button>
 
-<div class="card">
+<div class="map">
 
-<h2>Jawa Tengah</h2>
-
-<p>
-
-Di wilayah ini perjalanan terasa seperti memasuki halaman sejarah yang masih hidup. Tradisi, budaya, dan filosofi lama tetap berdiri berdampingan dengan kehidupan hari ini.
-
-Setiap kota seakan menyimpan lapisan cerita dari masa lalu. Mengingatkan bahwa perjalanan bukan hanya tentang melihat tempat baru, tetapi juga tentang memahami kisah yang telah ada jauh sebelum kita datang.
-
-</p>
+Aceh → Jawa → Kalimantan → Bali → Nusa Tenggara → Sulawesi → Maluku → Papua
 
 </div>
 
-<div class="card">
-
-<h2>Yogyakarta</h2>
-
-<p>
-
-Di antara kota-kota di Pulau Jawa, Yogyakarta memiliki cara unik untuk tinggal di ingatan seseorang. Kota ini bukan hanya pusat pendidikan dan budaya, tetapi juga tempat di mana tradisi dan kehidupan modern berjalan berdampingan.
-
-Banyak orang datang dengan rencana sederhana: sekadar berkunjung. Namun sering kali mereka pulang dengan sesuatu yang berbeda — kenangan.
-
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>Jawa Timur</h2>
-
-<p>
-
-Di ujung perjalanan Pulau Jawa, gunung-gunung berdiri tinggi dan laut membentang luas di cakrawala. Di tempat seperti ini seseorang biasanya menyadari satu hal sederhana.
-
-Bahwa perjalanan sejauh apa pun akhirnya bukan hanya tentang tempat yang kita datangi.
-
-Tetapi tentang siapa yang berjalan bersama kita di sepanjang jalan itu.
-
-</p>
-
-</div>
+<div class="ship">⛵</div>
 
 </section>
 
-<!-- PENUTUP -->
 
-<section>
 
-<p class="story">
+<section class="place fade">
 
-Perjalanan melintasi Pulau Jawa mungkin terlihat sederhana di peta.
+<h2>Aceh</h2>
 
-Namun ketika benar-benar dijalani, setiap tempat memiliki cerita yang berbeda.
+<p>
 
-Ada kota yang ramai dengan kehidupan,  
-ada desa yang berjalan lebih pelan bersama waktunya,  
-dan ada juga tempat-tempat sunyi yang membuat seseorang berhenti sejenak untuk menikmati dunia yang sedang ia lihat.
+Aceh dikenal sebagai Serambi Mekah.  
+Wilayah ini menjadi salah satu pintu awal  
+masuknya Islam ke Nusantara.
 
-Kadang perjalanan bukan tentang seberapa jauh kita pergi.
+Di ujung barat Indonesia ini  
+perjalanan dimulai.
 
-Kadang perjalanan hanya tentang bagaimana cara kita melihat dunia setelahnya.
+Tempat yang mengingatkan bahwa  
+setiap langkah panjang  
+selalu memiliki titik awal yang sederhana.
 
 </p>
 
 </section>
 
-<!-- PESAN -->
 
-<footer>
 
-<h2>Kenapa Halaman Ini Ada</h2>
+<section class="place fade">
+
+<h2>Jawa</h2>
 
 <p>
 
-Mungkin halaman ini hanya sebuah website kecil.
+Pulau Jawa adalah pusat sejarah dan kehidupan modern Indonesia.  
+Di sini kerajaan besar pernah berdiri  
+dan kota besar terus berkembang.
 
-Tidak besar, tidak juga sempurna.
+Namun di balik hiruk pikuknya,  
+Jawa selalu punya sudut kecil  
+yang menyimpan cerita tenang.
 
-Tapi ada alasan kenapa halaman ini dibuat.
+</p>
 
-Kadang ketika seseorang membayangkan perjalanan,  
-ia tidak hanya membayangkan tempat-tempat yang akan ia lihat.
+</section>
 
-Ia juga membayangkan siapa yang mungkin berjalan bersamanya.
 
-Dan entah kenapa, ketika membayangkan perjalanan melintasi Indonesia,  
-aku selalu merasa bahwa perjalanan itu akan terasa lebih menyenangkan jika tidak dijalani sendirian.
+
+<section class="place fade">
+
+<h2>Kalimantan</h2>
+
+<p>
+
+Hutan tropis Kalimantan adalah salah satu yang terbesar di dunia.  
+Sungai-sungainya panjang  
+dan kehidupan berjalan lebih pelan dibanding kota besar.
+
+Di tempat seperti ini,  
+alam mengajarkan bahwa ketenangan  
+sering kali lebih berarti daripada keramaian.
+
+</p>
+
+</section>
+
+
+
+<section class="place fade">
+
+<h2>Bali</h2>
+
+<p>
+
+Bali dikenal dunia karena budayanya yang kuat  
+dan alamnya yang memikat.
+
+Di pulau ini, senja selalu terasa sedikit berbeda.  
+Langit berubah warna perlahan  
+dan waktu seperti berjalan lebih pelan.
+
+</p>
+
+</section>
+
+
+
+<section class="place fade">
+
+<h2>Nusa Tenggara</h2>
+
+<p>
+
+Wilayah ini dipenuhi pulau-pulau kecil  
+dengan laut biru yang luas.
+
+Di sinilah Komodo hidup  
+sebagai salah satu makhluk purba terakhir di dunia.
+
+Tempat yang menunjukkan  
+bahwa alam Indonesia masih menyimpan banyak keajaiban.
+
+</p>
+
+</section>
+
+
+
+<section class="place fade">
+
+<h2>Sulawesi</h2>
+
+<p>
+
+Sulawesi memiliki budaya yang sangat beragam.  
+Dari tradisi Toraja hingga laut Bunaken yang terkenal di dunia.
+
+Pulau ini seperti buku panjang  
+yang setiap halamannya berisi cerita baru.
+
+</p>
+
+</section>
+
+
+
+<section class="place fade">
+
+<h2>Maluku</h2>
+
+<p>
+
+Maluku pernah menjadi pusat perdagangan rempah dunia.  
+Berabad-abad lalu bangsa-bangsa datang ke sini  
+hanya untuk mencari kekayaan alamnya.
+
+Hari ini Maluku tetap sederhana,  
+dengan laut yang tenang dan pulau-pulau yang damai.
+
+</p>
+
+</section>
+
+
+
+<section class="place fade">
+
+<h2>Papua</h2>
+
+<p>
+
+Papua adalah tempat  
+di mana matahari Indonesia pertama kali terbit.
+
+Pegunungan, hutan luas,  
+dan budaya yang sangat kaya  
+menjadikannya salah satu wilayah paling unik di Nusantara.
+
+Perjalanan dari barat akhirnya sampai di timur.
+
+</p>
+
+</section>
+
+
+
+<section class="place fade">
+
+<h2>Catatan Kecil</h2>
+
+<p>
+
+Indonesia terlalu luas untuk dipahami  
+hanya melalui peta atau buku.
+
+Kadang kita perlu benar-benar melihatnya  
+untuk mengerti seberapa indah negeri ini.
 
 </p>
 
 <br>
 
-<h2>Pesan Kecil</h2>
-
 <p>
 
-Caca,
+Dan kadang, ketika melihat semua tempat seperti ini,  
+terlintas satu pikiran sederhana.
 
-dunia ini luas.
-
-Ada banyak tempat indah yang mungkin belum pernah kita lihat.
-
-Gunung yang berdiri tinggi di kejauhan,  
-laut yang tenang di ujung cakrawala,  
-dan kota-kota yang penuh dengan cerita dari masa lalu.
-
-Semua tempat itu akan tetap ada, entah kita datang atau tidak.
-
-Tapi perjalanan sering terasa berbeda karena satu hal kecil.
-
-Bukan tempatnya.
-
-Melainkan orang yang berjalan di samping kita ketika melihat semuanya.
-
-Aku tidak tahu kapan perjalanan itu benar-benar dimulai.
-
-Mungkin tidak hari ini.
-
-Tapi kalau suatu hari nanti langkah itu benar-benar terjadi, mungkin semuanya akan terasa sedikit familiar.
-
-Karena tanpa sadar, kita pernah memulainya dari sini.
-
-Dari sebuah halaman kecil di internet.
-
-— Sigit
+Bahwa perjalanan jauh  
+sering kali tidak terlalu terasa jauh  
+ketika ada seseorang yang berjalan di arah yang sama.
 
 </p>
 
+<br>
+
+<p>
+
+Bukan tentang harus pergi bersama.  
+Bukan juga tentang merencanakan sesuatu.
+
+Hanya sekadar menyadari  
+bahwa beberapa perjalanan  
+akan terasa lebih menarik  
+jika tidak dijalani sendirian.
+
+</p>
+
+</section>
+
+
+
+<footer>
+
+Sigit
+
 </footer>
+
+
 
 <script>
 
-/* TYPING EFFECT */
+function scrollNext(){
 
-const text = "Hai Caca. Ayo kita keliling Indonesia bareng Sigit. Kita mulai dari Pulau Jawa.";
-let i=0;
+window.scrollTo({
 
-function type(){
-if(i<text.length){
-document.getElementById("typing").innerHTML+=text.charAt(i);
-i++;
-setTimeout(type,40);
+top:window.innerHeight,
+
+behavior:'smooth'
+
+});
+
 }
-}
 
-type();
 
-/* SCROLL ANIMATION */
-
-const cards=document.querySelectorAll('.card');
+const elements=document.querySelectorAll('.fade');
 
 window.addEventListener('scroll',()=>{
-cards.forEach(card=>{
-const cardTop=card.getBoundingClientRect().top;
-const trigger=window.innerHeight*0.85;
 
-if(cardTop<trigger){
-card.classList.add('show');
+elements.forEach(el=>{
+
+const top=el.getBoundingClientRect().top;
+
+if(top<window.innerHeight-100){
+
+el.classList.add('show');
+
 }
+
 });
+
 });
+
+
+const canvas=document.getElementById("stars");
+const ctx=canvas.getContext("2d");
+
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+
+let stars=[];
+
+for(let i=0;i<200;i++){
+
+stars.push({
+
+x:Math.random()*canvas.width,
+y:Math.random()*canvas.height,
+r:Math.random()*2
+
+});
+
+}
+
+function draw(){
+
+ctx.clearRect(0,0,canvas.width,canvas.height);
+
+ctx.fillStyle="white";
+
+stars.forEach(s=>{
+
+ctx.beginPath();
+ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
+ctx.fill();
+
+});
+
+requestAnimationFrame(draw);
+
+}
+
+draw();
 
 </script>
 
 </body>
-
 </html>
