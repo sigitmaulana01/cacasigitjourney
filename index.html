@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Journey Across Java</title>
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:#020617;
+color:white;
+line-height:1.8;
+overflow-x:hidden;
+}
+
+/* BACKGROUND BINTANG */
+
+.stars{
+position:fixed;
+width:100%;
+height:100%;
+background:url("https://www.transparenttextures.com/patterns/stardust.png");
+animation:starsMove 120s linear infinite;
+z-index:-1;
+}
+
+@keyframes starsMove{
+from{background-position:0 0;}
+to{background-position:10000px 5000px;}
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-box{
+max-width:750px;
+}
+
+.hero h1{
+font-size:50px;
+letter-spacing:2px;
+}
+
+.typing{
+font-size:20px;
+margin-top:20px;
+opacity:0.9;
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:14px 34px;
+background:#fbbf24;
+color:black;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+/* SECTION */
+
+section{
+max-width:900px;
+margin:auto;
+padding:80px 20px;
+}
+
+/* CARD */
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:35px;
+margin:40px 0;
+border-radius:18px;
+border:1px solid rgba(255,255,255,0.1);
+backdrop-filter:blur(8px);
+transform:translateY(60px);
+opacity:0;
+transition:0.9s;
+}
+
+.card.show{
+transform:translateY(0);
+opacity:1;
+}
+
+.card h2{
+color:#fbbf24;
+margin-bottom:10px;
+}
+
+/* STORY */
+
+.story{
+font-size:21px;
+max-width:720px;
+margin:auto;
+text-align:center;
+line-height:2;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:80px 20px;
+opacity:0.8;
+max-width:800px;
+margin:auto;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<div class="hero-box">
+
+<h1>Journey Across Java</h1>
+
+<p class="typing" id="typing"></p>
+
+<a href="#journey" class="btn">Mulai Perjalanan</a>
+
+</div>
+
+</div>
+
+<!-- DESTINASI -->
+
+<section id="journey">
+
+<div class="card">
+
+<h2>Banten</h2>
+
+<p>
+
+Di barat Pulau Jawa perjalanan ini dimulai. Dahulu wilayah ini menjadi salah satu gerbang penting Nusantara, tempat para pedagang dari berbagai penjuru dunia datang membawa rempah, bahasa, dan cerita dari negeri yang jauh.
+
+Angin laut di pesisir barat terasa tenang. Di tempat seperti ini seseorang biasanya mulai sadar bahwa dunia ternyata jauh lebih luas dari yang selama ini ia bayangkan.
+
+Setiap perjalanan besar hampir selalu dimulai dari tempat yang sederhana seperti ini.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Jawa Barat</h2>
+
+<p>
+
+Memasuki Jawa Barat, lanskap berubah menjadi pegunungan hijau dan udara yang terasa lebih sejuk. Tanah yang subur membuat kehidupan tumbuh dengan tenang di antara sawah, hutan, dan kota.
+
+Budaya Sunda yang hidup di wilayah ini dikenal dengan kelembutannya. Barangkali karena itu perjalanan di sini terasa lebih santai, seperti percakapan panjang yang tidak terasa waktunya.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Jawa Tengah</h2>
+
+<p>
+
+Di wilayah ini perjalanan terasa seperti memasuki halaman sejarah yang masih hidup. Tradisi, budaya, dan filosofi lama tetap berdiri berdampingan dengan kehidupan hari ini.
+
+Setiap kota seakan menyimpan lapisan cerita dari masa lalu. Mengingatkan bahwa perjalanan bukan hanya tentang melihat tempat baru, tetapi juga tentang memahami kisah yang telah ada jauh sebelum kita datang.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Yogyakarta</h2>
+
+<p>
+
+Di antara kota-kota di Pulau Jawa, Yogyakarta memiliki cara unik untuk tinggal di ingatan seseorang. Kota ini bukan hanya pusat pendidikan dan budaya, tetapi juga tempat di mana tradisi dan kehidupan modern berjalan berdampingan.
+
+Banyak orang datang dengan rencana sederhana: sekadar berkunjung. Namun sering kali mereka pulang dengan sesuatu yang berbeda — kenangan.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Jawa Timur</h2>
+
+<p>
+
+Di ujung perjalanan Pulau Jawa, gunung-gunung berdiri tinggi dan laut membentang luas di cakrawala. Di tempat seperti ini seseorang biasanya menyadari satu hal sederhana.
+
+Bahwa perjalanan sejauh apa pun akhirnya bukan hanya tentang tempat yang kita datangi.
+
+Tetapi tentang siapa yang berjalan bersama kita di sepanjang jalan itu.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- PENUTUP -->
+
+<section>
+
+<p class="story">
+
+Perjalanan melintasi Pulau Jawa mungkin terlihat sederhana di peta.
+
+Namun ketika benar-benar dijalani, setiap tempat memiliki cerita yang berbeda.
+
+Ada kota yang ramai dengan kehidupan,  
+ada desa yang berjalan lebih pelan bersama waktunya,  
+dan ada juga tempat-tempat sunyi yang membuat seseorang berhenti sejenak untuk menikmati dunia yang sedang ia lihat.
+
+Kadang perjalanan bukan tentang seberapa jauh kita pergi.
+
+Kadang perjalanan hanya tentang bagaimana cara kita melihat dunia setelahnya.
+
+</p>
+
+</section>
+
+<!-- PESAN -->
+
+<footer>
+
+<h2>Kenapa Halaman Ini Ada</h2>
+
+<p>
+
+Mungkin halaman ini hanya sebuah website kecil.
+
+Tidak besar, tidak juga sempurna.
+
+Tapi ada alasan kenapa halaman ini dibuat.
+
+Kadang ketika seseorang membayangkan perjalanan,  
+ia tidak hanya membayangkan tempat-tempat yang akan ia lihat.
+
+Ia juga membayangkan siapa yang mungkin berjalan bersamanya.
+
+Dan entah kenapa, ketika membayangkan perjalanan melintasi Indonesia,  
+aku selalu merasa bahwa perjalanan itu akan terasa lebih menyenangkan jika tidak dijalani sendirian.
+
+</p>
+
+<br>
+
+<h2>Pesan Kecil</h2>
+
+<p>
+
+Caca,
+
+dunia ini luas.
+
+Ada banyak tempat indah yang mungkin belum pernah kita lihat.
+
+Gunung yang berdiri tinggi di kejauhan,  
+laut yang tenang di ujung cakrawala,  
+dan kota-kota yang penuh dengan cerita dari masa lalu.
+
+Semua tempat itu akan tetap ada, entah kita datang atau tidak.
+
+Tapi perjalanan sering terasa berbeda karena satu hal kecil.
+
+Bukan tempatnya.
+
+Melainkan orang yang berjalan di samping kita ketika melihat semuanya.
+
+Aku tidak tahu kapan perjalanan itu benar-benar dimulai.
+
+Mungkin tidak hari ini.
+
+Tapi kalau suatu hari nanti langkah itu benar-benar terjadi, mungkin semuanya akan terasa sedikit familiar.
+
+Karena tanpa sadar, kita pernah memulainya dari sini.
+
+Dari sebuah halaman kecil di internet.
+
+— Sigit
+
+</p>
+
+</footer>
+
+<script>
+
+/* TYPING EFFECT */
+
+const text = "Hai Caca. Ayo kita keliling Indonesia bareng Sigit. Kita mulai dari Pulau Jawa.";
+let i=0;
+
+function type(){
+if(i<text.length){
+document.getElementById("typing").innerHTML+=text.charAt(i);
+i++;
+setTimeout(type,40);
+}
+}
+
+type();
+
+/* SCROLL ANIMATION */
+
+const cards=document.querySelectorAll('.card');
+
+window.addEventListener('scroll',()=>{
+cards.forEach(card=>{
+const cardTop=card.getBoundingClientRect().top;
+const trigger=window.innerHeight*0.85;
+
+if(cardTop<trigger){
+card.classList.add('show');
+}
+});
+});
+
+</script>
+
+</body>
+
+</html>
